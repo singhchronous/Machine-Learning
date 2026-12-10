@@ -1,0 +1,23 @@
+id,family,description,best_params,cv_rmse,cv_rmse_sd,cv_mae,cv_r2,n_configs,fit_seconds
+B0,Baseline,Global mean,defaults,249.417,15.591,190.977,-0.25,1,1.1
+B1,Baseline,Mean per (working day × hour) cell,defaults,159.839,9.985,118.784,0.486,1,0.1
+L1,OLS,OLS · raw integer codes · raw target,defaults,188.155,11.941,149.738,0.289,1,0.1
+L2,OLS,OLS · raw integer codes · log target,defaults,219.511,21.375,155.814,0.019,1,0.1
+L3,Linear Regression,"One-hot categoricals, no hr×workingday · log target",defaults,142.581,21.787,99.516,0.577,1,0.3
+L4,Linear Regression,One-hot + hr×workingday interaction · log target,defaults,121.087,40.008,75.443,0.661,1,0.5
+L5,Polynomial Regression,L4 + polynomial weather terms · log target,{'poly_degree': 2},95.538,26.795,61.311,0.795,2,1.0
+L6,Ridge,Ridge on polynomial features · log target,"{'alpha': 100, 'poly_degree': 3}",76.283,11.841,51.639,0.877,10,1.8
+L7,Lasso,Lasso on polynomial features · log target,"{'alpha': 0.003, 'poly_degree': 2}",80.235,6.984,54.189,0.869,5,36.5
+L8,Bayesian Ridge,Bayesian Ridge on polynomial features · log target,{'poly_degree': 2},94.179,27.332,60.708,0.8,2,2.6
+U1,PCA + Linear,PCA on one-hot/scaled features → Linear Regression · log target,{'pca__n_components': 80},121.087,40.008,75.443,0.661,4,1.7
+T1,Decision Tree,Single regression tree · raw target,"{'max_depth': 12, 'min_samples_leaf': 5}",76.305,6.414,47.937,0.881,12,4.2
+T2,Bagging,Bagged trees (100) · raw target,{'max_samples': 0.5},64.674,6.424,41.342,0.915,2,31.3
+T3,Random Forest,Random forest (300) · raw target,"{'max_features': 0.6, 'min_samples_leaf': 3}",63.203,6.143,40.954,0.918,6,148.1
+T4,Random Forest,Random forest (300) · log target,"{'max_features': 1.0, 'min_samples_leaf': 3}",66.877,6.941,42.262,0.909,6,155.4
+G1,Gradient Boosting,sklearn GradientBoosting (squared loss) · raw target,{'max_depth': 6},57.834,4.232,37.461,0.932,2,60.6
+G2,Gradient Boosting,sklearn GradientBoosting · log target,{'max_depth': 6},56.28,4.302,35.577,0.935,2,61.3
+G3,Gradient Boosting,HistGradientBoosting (squared loss) · log target,"{'l2_regularization': 1.0, 'max_leaf_nodes': 31}",57.934,6.915,36.604,0.93,4,11.9
+G4,Gradient Boosting,HistGradientBoosting (Poisson loss) · raw target,"{'l2_regularization': 1.0, 'max_leaf_nodes': 31}",56.279,8.994,35.809,0.933,4,17.9
+U2,K-Means feature + GB,G4 + K-Means weather-regime label (fit per fold),defaults,57.377,7.864,36.355,0.931,1,7.0
+E1,Ensemble (Ridge + GB),Weighted average of L6 Ridge and G4 Poisson boosting,"{'weights': [1, 3]}",54.93,6.034,34.774,0.937,3,14.9
+X1,Extension (lags),G4 + demand 1h/24h/168h earlier (nowcasting setting),defaults,47.169,2.343,30.282,0.955,1,4.0

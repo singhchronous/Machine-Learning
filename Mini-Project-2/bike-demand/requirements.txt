@@ -1,0 +1,13 @@
+# scikit-learn is pinned exactly: the saved model (models/*.joblib) must be loaded
+# with the same version it was trained with.
+scikit-learn==1.9.1
+numpy>=2.0
+pandas>=2.2
+statsmodels>=0.14
+matplotlib>=3.8
+joblib>=1.4
+streamlit>=1.40
+altair>=5.0
+# to run the notebooks
+jupyter
+ipykernel

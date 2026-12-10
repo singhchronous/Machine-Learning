@@ -1,0 +1,14 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+report/latex/*.aux
+report/latex/*.log
+report/latex/*.out
+report/latex/*.toc
+report/latex/*.lof
+report/latex/*.lot
+
+# report build tooling (kept locally, not part of the submission)
+report/latex/
+report/build_report.py
+report/take_screenshots.py

@@ -1,0 +1,73 @@
+{
+  "model_id": "E1",
+  "family": "Ensemble (Ridge + GB)",
+  "description": "Weighted average of L6 Ridge and G4 Poisson boosting",
+  "best_params": "{'weights': [1, 3]}",
+  "features": [
+    "season",
+    "mnth",
+    "hr",
+    "weekday",
+    "weathersit",
+    "wd_hr",
+    "daypart",
+    "yr",
+    "holiday",
+    "workingday",
+    "temp",
+    "atemp",
+    "hum",
+    "windspeed",
+    "hr_sin",
+    "hr_cos",
+    "doy_sin",
+    "doy_cos",
+    "wind_zero"
+  ],
+  "cv": {
+    "RMSE": 54.93,
+    "MAE": 34.77,
+    "R2": 0.9372
+  },
+  "test": {
+    "RMSE": 66.5998,
+    "MAE": 44.4833,
+    "R2": 0.8908,
+    "RMSLE": 0.3779,
+    "RMSE_excl_Sandy": 66.3208
+  },
+  "deployment_training_data": "2011-01-01 to 2012-12-31 (17,379 hours)",
+  "residual_interval_by_prediction": [
+    {
+      "lo": -1.0,
+      "hi": 50.0,
+      "q10": -8.456401899503934,
+      "q90": 12.154774275658758
+    },
+    {
+      "lo": 50.0,
+      "hi": 150.0,
+      "q10": -32.67182312478409,
+      "q90": 63.80255968635911
+    },
+    {
+      "lo": 150.0,
+      "hi": 300.0,
+      "q10": -45.4052276006961,
+      "q90": 106.56731346084752
+    },
+    {
+      "lo": 300.0,
+      "hi": 500.0,
+      "q10": -46.44725246550416,
+      "q90": 153.1356901993411
+    },
+    {
+      "lo": 500.0,
+      "hi": 2000.0,
+      "q10": -50.3907820132448,
+      "q90": 166.71746310970508
+    }
+  ],
+  "sklearn_version": "1.9.1"
+}

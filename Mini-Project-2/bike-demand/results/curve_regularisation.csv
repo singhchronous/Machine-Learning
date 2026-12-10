@@ -1,0 +1,15 @@
+model,alpha,cv_rmse
+Ridge (degree 3),0.1,97.13
+Ridge (degree 3),1.0,96.87
+Ridge (degree 3),3.0,93.6
+Ridge (degree 3),10.0,89.81
+Ridge (degree 3),30.0,83.43
+Ridge (degree 3),100.0,76.28
+Ridge (degree 3),300.0,88.56
+Ridge (degree 3),1000.0,129.74
+Lasso (degree 2),0.0,94.15
+Lasso (degree 2),0.0,90.77
+Lasso (degree 2),0.0,83.46
+Lasso (degree 2),0.0,80.23
+Lasso (degree 2),0.01,112.07
+Lasso (degree 2),0.03,166.05

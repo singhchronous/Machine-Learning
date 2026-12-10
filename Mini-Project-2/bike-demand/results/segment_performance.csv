@@ -1,0 +1,21 @@
+segment,level,hours,mean_actual,RMSE,MAE,bias,rel_MAE_%
+season_name,Fall,2098.0,245.7,66.9,44.7,30.5,18.2
+season_name,Spring,1942.0,261.2,52.8,32.9,-2.5,12.6
+season_name,Summer,2256.0,284.3,58.0,36.7,12.6,12.9
+season_name,Winter,262.0,78.7,50.7,33.6,-17.7,42.8
+weather,Clear,4354.0,276.9,53.5,34.9,12.1,12.6
+weather,Mist/cloudy,1742.0,233.3,60.9,39.5,15.9,16.9
+weather,Rain/snow,462.0,157.6,94.6,61.4,6.0,39.0
+regime,R0: hot & dry,2085.0,399.6,62.8,43.8,9.2,11.0
+regime,R1: mild & humid,2337.0,188.5,56.4,32.0,8.7,17.0
+regime,R2: cool & humid,1207.0,151.0,57.3,36.7,19.1,24.3
+regime,R3: cool & dry,929.0,246.3,60.8,41.7,21.8,16.9
+day_type,Weekend/holiday,2087.0,245.8,60.5,39.3,8.6,16.0
+day_type,Working day,4471.0,262.1,58.7,37.4,14.5,14.3
+daypart,evening_peak,1096.0,513.1,91.5,70.2,22.8,13.7
+daypart,late_evening,1096.0,208.5,46.1,33.0,9.9,15.8
+daypart,midday,1641.0,315.8,60.5,43.6,12.2,13.8
+daypart,morning_peak,1092.0,294.9,68.8,46.9,20.6,15.9
+daypart,night,1633.0,32.9,14.9,8.2,2.8,24.9
+period,CV (Apr–Sep 2012),4390.0,275.5,55.3,34.8,6.0,12.6
+period,Test (Oct–Dec 2012),2168.0,219.2,66.6,44.5,26.1,20.3
